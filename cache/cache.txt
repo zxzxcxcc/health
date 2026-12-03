@@ -1,0 +1,317 @@
+#EXTM3U x-tvg-url="http://geoiptv.me:8880/xmltv.php?username=1be66dc8&password=2cb48de8"
+
+
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/44dd8cb2d466527269869987655cec66.png" group-title="Bhakti",Aastha HD
+https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/chunklist_b4628000.m3u8
+#EXTINF:-1 tvg-logo="https://github.com/Maxmentor/tvchannels-togo/blob/main/aastha-bhajan-in.png?raw=true" group-title="Bhakti",Aastha Bhajan
+https://aasthaott.akamaized.net/110923/smil:bhajan.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/eb3a6a636f9786dbf5416cc424ef2698.png" group-title="Bhakti",Vaidik
+https://aasthaott.akamaized.net/110923/smil:vedic.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 tvg-logo="https://bhaktiappproduction.s3.ap-south-1.amazonaws.com/videos/video/56888741566764sanskar.png" group-title="Bhakti",Sanskar HD
+https://d26idhjf0y1p2g.cloudfront.net/out/v1/cd66dd25b9774cb29943bab54bbf3e2f/index_19.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/cb75e0ad6c6117a19b17f762903a690b.png" group-title="Bhakti",Shubh HD
+https://d2g1vdc6ozl2o8.cloudfront.net/out/v1/0a0dc7d7911b4fddbb4dfc963fdd4b9e/index_18.m3u8
+#EXTINF:-1 tvg-logo="https://bhaktiappproduction.s3.ap-south-1.amazonaws.com/videos/video/2520556satsang.png" group-title="Bhakti",Satsang HD
+https://d2vfwvjxwtwq1t.cloudfront.net/out/v1/6b24239d5517495b986e7705490c6e65/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d7/StarPlus_Logo.png" group-title="ENTERTAINMENT",STAR PLUS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/326092.ts
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/SQ8XkXAuBoN16kbfyNXNzi_mMl-9TjRULTLz_Iqdgze4QH9za7grZSb5csVRD6O7tu4" group-title="ENTERTAINMENT",STAR BHARAT HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/60154.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/dc907349bd1e994ab09b59addbf47839.png" group-title="ENTERTAINMENT",STAR UTSAV HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1039605.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/ac0051f6c882b02c3fe17788059451b4.png" group-title="ENTERTAINMENT",& TV HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/326593.ts
+#EXTINF:-1 tvg-logo="https://wallpapers.com/images/hd/sony-sab-television-channel-logo-zer5x8nmlbgnbujk.jpg" group-title="ENTERTAINMENT",SAB HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179143.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/0e58e330ad32a26c6c51fbcb68b2f280.png" group-title="ENTERTAINMENT",SET FHD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179098.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH3kjZT8CrJYcLDjnY65MuYR1mNat3Cmt3cw&s" group-title="ENTERTAINMENT",SONY PAL SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325997.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/abe8fbca0832280a88dc5983147bf0de.png" group-title="ENTERTAINMENT",ZEE TV HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32140.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/d1a0bd941bfa200d0d53d7949e3397ee.png" group-title="ENTERTAINMENT",ANMOL SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325395.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/6ecc6987b5469c68bb4d4322e42283a5.png" group-title="ENTERTAINMENT",COLORS FHD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179093.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/6ecc6987b5469c68bb4d4322e42283a5.png" group-title="ENTERTAINMENT",COLORS RISHTEY SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/326594.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/56a03da6ecc774ca1dd913c99c6b429f.png" group-title="ENTERTAINMENT",BIG MAGIC SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1043108.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQegJhtPBNJjUflqU-FpyDz1xbQKnr6wCW317lPYNLzlg&s=10" group-title="ENTERTAINMENT",Dangal 2
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1043115.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTool_RfleeUZ5fv_iSLDQbB6gTz8YmW4RsOW4xSviBvw&s" group-title="ENTERTAINMENT",Dangal TV
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1074999.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/chimg/4678899977.png" group-title="MOVIES",SONY  MAX HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/60157.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf5D5fyi5Yc7-UCqPza4lW1DV5Schi97PiD5no8a_bdg&s" group-title="MOVIES",SONY MAX 1 SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1074996.ts
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2024-11/c1dd82929a5c0356b690fb581cdd5ae9.jpeg" group-title="MOVIES",SONY MAX 2 SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32196.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlmG91CwiSMgR1BTD2ZDbR9rGXJbC2BAjZ3w&s" group-title="MOVIES",SONY WAH SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1047670.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbYdub4JpLG6b-xYbyvuZTz9eIJRGOGEG7kQ&s" group-title="MOVIES",AIRTEL MINIPLEX HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1058762.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/59975785291.png" group-title="MOVIES",STAR GOLD HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32161.ts
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-02/30af3c510bcfdb3845c56a67a1c3bd61.png" group-title="MOVIES",STAR SELECT HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/326257.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/69390864761.png" group-title="MOVIES",STAR GOLD 2 HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32205.ts
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2024-08/fcfbf2a1877ed32b46cb2e8e12520dfa.png" group-title="MOVIES",STAR UTSAV MOVIS SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/326047.ts
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/39e4ba0feeb32d7265b5d927f3b7c668.png" group-title="MOVIES",STAR GOLD ROMNS SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/522181.ts
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/39e4ba0feeb32d7265b5d927f3b7c668.png" group-title="MOVIES",Star Gold THL SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325483.ts
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/085bf305157db5fde8b5efdf9e67c0eb.png" group-title="MOVIES",ZEE CINEMA HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325485.ts
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/085bf305157db5fde8b5efdf9e67c0eb.png" group-title="MOVIES",ZEE CINEMA SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1076066.ts
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/a1f81b40485819fec3ef445eb88d0557.png" group-title="MOVIES",& PICTURES FHD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325319.ts
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-05/3065653535cdfa318a8185d152607846.png" group-title="MOVIES",Colors Cineplex HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/584456.ts
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-05/3065653535cdfa318a8185d152607846.png" group-title="MOVIES",CINEPLEX BOLLYWOOD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/60127.ts
+#EXTINF:-1 tvg-logo="https://www.lyngsat.com/logo/tv/cc/colors-cineplex-superhits-in.png" group-title="MOVIES",COLORS CINEPLEX SUPERHITS SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32142.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/fc206a0b6638d335172236ae7503db4e.png" group-title="MOVIES",ZEE Bollywood
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1037905.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/31bb083e13e39fcd766423ea37ad7ca9.png" group-title="MOVIES",Zee Classic SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32132.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/chimg/5823186724.png" group-title="MOVIES",ANMOL CINEMA SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32148.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNcpJyX_4SHAqeH4vGExD3axnKopMqJmV3pQ&s" group-title="MOVIES",ANMOL CINEMA 2 SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1058765.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/B4U_Kadak.jpeg/revision/latest?cb=20200320100818" group-title="MOVIES",B4U SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/587546.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/41755892411.png" group-title="MOVIES",ZEE ACTION HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179096.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/a1ef31e41d1c9f847a947f5d4364f57d.png" group-title="MOVIES",SONY PIX 4K
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/586747.ts
+#EXTINF:-1 tvg-logo="https://pluspng.com/img-png/star-movies-logo-png-star-movies-hd-star-movies-png-300.png" group-title="MOVIES",STAR Movies 4K
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/586723.ts
+#EXTINF:-1 tvg-logo="https://pluspng.com/img-png/star-movies-logo-png-star-movies-hd-star-movies-png-300.png" group-title="MOVIES",STAR MOVIES SELECT  4K
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/586767.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/896c4e820aef64925416c28f3faf1f1b.png" group-title="MOVIES",MN+ 4K
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/586720.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/84b4574bc2fbb0c5edcef5adca04f960.png" group-title="MOVIES",MOVIES NOW 4K
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/586771.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/637c89a29a602468ce0bffc8cb1fea6f.png" group-title="MOVIES",&Xplor 4K
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/586763.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Sony_Sports_Ten_1.png/revision/latest/scale-to-width-down/340?cb=20221025083646" group-title="SPORTS",SONY TEN 1 HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325506.ts
+#EXTINF:-1 tvg-logo="https://assets-prod.services.toffeelive.com/w_256,q_75,f_webp/sy5m-JQBv9knK3AHYTTk/posters/5e40bf0e-633f-4d37-a3b2-3d606f0ac19a.png" group-title="SPORTS",SONY TEN 2 HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32169.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/ff/Sony_Sports_Ten_3.png/revision/latest/scale-to-width-down/460?cb=20221025085433" group-title="SPORTS",IN SONY TEN 3 SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1043126.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/ff/Sony_Sports_Ten_3.png/revision/latest/scale-to-width-down/460?cb=20221025085433" group-title="SPORTS",SONY TEN 3 HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325387.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzetBdZ-mAZ552ehUvqTm7r8CSJkZWpJkQpg&s" group-title="SPORTS",SONY TEN 5 HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32179.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/ee28fa483fd6ed3f989bd4c1bb0eab6b.png" group-title="SPORTS",STAR SPORT 108E
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1042682.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/ee28fa483fd6ed3f989bd4c1bb0eab6b.png" group-title="SPORTS",STAR SPORTS 1 HD  83E
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179348.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/ee28fa483fd6ed3f989bd4c1bb0eab6b.png" group-title="SPORTS",IN : STAR SPORTS 1 SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1053169.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/87425eefc162d5887894dc8688837d4a.png" group-title="SPORTS",STAR SPORTS HINDI HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179338.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/ee28fa483fd6ed3f989bd4c1bb0eab6b.png" group-title="SPORTS",STAR SPORTS 1 HINDI SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1042279.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/c9b1a43f3979676efb34cb2fb0c7b1b8.png" group-title="SPORTS",STAR SPORTS 2 HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179342.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/c9b1a43f3979676efb34cb2fb0c7b1b8.png" group-title="SPORTS",STAR SPORT 2 HINDH HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32139.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/1b697c9952c2b629729569e9b64a5249.png" group-title="SPORTS",STAR SPORTS 3 SD ENG
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179353.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/8e8b373b9cffe7f4fe7a4097d3080ba1.png" group-title="SPORTS",STAR SPORTS SELECT 2 HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32158.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/7c4491a30a3a8e479a892edae4ca81b5.png" group-title="SPORTS",STAR SPORTS SELECT 1 HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/60141.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/c9b1a43f3979676efb34cb2fb0c7b1b8.png" group-title="SPORTS",STAR SPORTS 2 HD TAMIL
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1046113.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/864df3f9f529dd21705f6051745f9a0d.png" group-title="SPORTS",Europsorts HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179146.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/95/Sony_Sports_Ten_4.png/revision/latest/scale-to-width-down/460?cb=20221025090401" group-title="SPORTS",Sony Ten 4 HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325174.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKrQLWYAaTRzUdh2Xa6tkmr2jpGyIO-8aPIA&s" group-title="KIDS",TOM & JERRY HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1058768.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8NZLkeFgIfjSw2BsltQPzIJMdpNrFcb7Hgg&s" group-title="KIDS",MOTU-PATLU 24 7 HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1056197.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/6a8784ce34c59a4e891e7274587857ae.png" group-title="KIDS",NICK HINDHI SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325220.ts
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1585530858186104832/1UsrsUMV_400x400.jpg" group-title="KIDS",SONY YAY SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32174.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/c6c3ed7455f000f1988f68575dcf59da.png" group-title="KIDS",POGO SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/191564.ts
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/05/Nick_Jr.logo.png" group-title="KIDS",NICK Junior  SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325513.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/7b38e4f12ac8a22b416f2c15029921cb.png" group-title="KIDS",DIsney Channel sd
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/108628.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/7b38e4f12ac8a22b416f2c15029921cb.png" group-title="KIDS",DIsney Channel HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325150.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/a80c5c214c380fe6062591e42049da1b.png" group-title="KIDS",IN Sonic Hindi
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325511.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/b827827b80b13904f6ca3b46f44ee8f4.png" group-title="KIDS",Cartoon Network SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/191549.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/b827827b80b13904f6ca3b46f44ee8f4.png" group-title="KIDS",Cartoon Network  HD+
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/111638.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/d640e4f65b8fef1077ab77d037409d4d.png" group-title="KIDS",Discovery KIDS SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/191566.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/eb956ec4772e3ca67ed036f83c447e87.png" group-title="KIDS",Super Hungama SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1043119.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/9c2afd9d3427fd87703656a89050a283.png" group-title="KIDS",WoW Kidz TV
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1043123.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/d77d78bd680fedc47e256041328cc991.png" group-title="NEWS",ZEE News HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32154.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/0e6631c43a3d77771b2848d5bd5e4bcc.png" group-title="NEWS",AAJ TAK SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/586764.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/5d7aa6a9cc562319ad9b39b4878e0415.png" group-title="NEWS",DD India HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/111792.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/7cc0dd4cb81a930b6cd402563aa0c236.png" group-title="NEWS",India Today NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/32098.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/fcc5da3ce2f8c9f5550364d05489e801.png" group-title="NEWS",NDTV HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/60171.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/c219076c1bd8b47c731b3110e7665db0.png" group-title="NEWS",NEWS 18 HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/60170.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/9a077b036f10791078dfe03cac38edff.png" group-title="NEWS",News 24 Live HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325248.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/72fb1e5ccea6268746636d1ad3c9ccfd.png" group-title="NEWS",ABP NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179139.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/5e0a48dcf6617d5b7bf4b35870b00308.png" group-title="NEWS",CNBC Awaaz HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325247.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/4055b9a0677bb764c3aadf230d54e52a.png" group-title="NEWS",Republic TV HD ( English
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/696332.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/86ba5906ea22330a84bc5a1e91134151.png" group-title="NEWS",Times Now Navbharat HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325370.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/7637dc57486c4d3e2469fad9d44665fe.png" group-title="NEWS",India NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325366.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/930b77f390fbe4fcc377f28aa947af92.png" group-title="NEWS",JK NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325369.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/9d12841dcb0afccf4e0704402ef28d88.png" group-title="NEWS",TV9 Bharatvarsh HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325368.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/d77d78bd680fedc47e256041328cc991.png" group-title="NEWS",Zee News HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179128.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/7cc0dd4cb81a930b6cd402563aa0c236.png" group-title="NEWS",India Today HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325361.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/753fbf809d9d1de15c60ec7b834eea7a.png" group-title="NEWS",NEWS X HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325367.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/092e78de8f8ecdc7d1a141ad02ac5c99.png" group-title="NEWS",Republic Bharat HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325259.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/86ba5906ea22330a84bc5a1e91134151.png" group-title="NEWS",Times NOW HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325254.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/5465ae856bf4b01785a01532282f5898.png" group-title="NEWS",WION TV HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325211.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/d5673c8d7ff969c0ae5f7d004cf4db2a.png" group-title="NEWS",ZEE Bihar JH HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325205.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/6c0e3352e46df68dcbd7bd0d7bbadb3d.png" group-title="NEWS",ZEE Business HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325200.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/81956548991.png" group-title="NEWS",ZEE Hindustan HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325204.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/fb7ee4fd61f756ea835d356b97661f96.png" group-title="NEWS",ZEE MP
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325381.ts
+#EXTINF:-1 tvg-logo="https://img-cdn.curl.pk/channels_icon_api/03321640538e365ed71bf97ae4c6263a.png" group-title="NEWS",ZEE UP UK HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325206.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEVP3-lXBVBhUvoc5NLAyorUzjnDQ8z89wLMTFplR-xg&s=10" group-title="Pakistan News",PAK: GEO NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1072033.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEVP3-lXBVBhUvoc5NLAyorUzjnDQ8z89wLMTFplR-xg&s=10" group-title="Pakistan News",PAK: GEO NEWS 4K
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1072030.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/chimg/32313745_1657644617675777_5323975266085634048_n.jpg" group-title="Pakistan News",PAK: GEO TEZ HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179048.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/84661142241.png" group-title="Pakistan News",PAK: ARY NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/612628.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/84661142241.png" group-title="Pakistan News",PAK: ARY NEWS 4K
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1060486.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/60039262291.png" group-title="Pakistan News",PAK: BOL NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179023.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/60039262291.png" group-title="Pakistan News",PAK: BOL NEWS 4K
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/1074503.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/41616518801.png" group-title="Pakistan News",PAK: 92 NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/404384.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/45159678421.png" group-title="Pakistan News",PAK: AAJ NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179029.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/19789896471.png" group-title="Pakistan News",PAK: HUM NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179024.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/64919560651.png" group-title="Pakistan News",PAK: EXPRESSNEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/178999.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/72535231701.png" group-title="Pakistan News",PAK: Dunya NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179018.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHMSnvOR2LG3kIt5ywQUh84g9dPHYSXtk2a1GmY-3f58nPRcL8-wr53oxP&s=10" group-title="Pakistan News",PAK: CITY 41 NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179025.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/58655444341.png" group-title="Pakistan News",PAK: 24 NEWS HD TV
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179057.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/55888903721.png" group-title="Pakistan News",PAK: ABB TAK PK HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179006.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/46805676431.png" group-title="Pakistan News",PAK: GNN NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179026.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/5112f24f234c70ec61fc71bcde80d418.png" group-title="Pakistan News",PAK: KTN News
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/714525.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/19254676311.png" group-title="Pakistan News",PAK: Sindh NEWS TV HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/114004.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/59741035991.png" group-title="Pakistan News",PAK: PTV News HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179039.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsxADadRXpqr0X1tscK5_T__bnj384sAFaDw&s" group-title="Pakistan News",PAK: PTV NATIONALY
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179038.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/10487829951.png" group-title="Pakistan News",PAK: Dawn News TV HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179064.ts
+#EXTINF:-1 tvg-logo="https://www.lyngsat.com/logo/tv/nn/news-one-pk.png" group-title="Pakistan News",PAK: NEWS ONE FHD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179079.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpTbP2onzOhqHXK1hU1D_3bnzBVKoCemywig&s" group-title="Pakistan News",PAK: SNN NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179030.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/18445239711.png" group-title="Pakistan News",PAK: Lahore NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/466101.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/66958911791.png" group-title="Pakistan News",PAK: Lahore Rang HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179052.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/c931bbd407a694a99edfde03afd66a58.png" group-title="Pakistan News",PAK: NEO NEWS TV HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179051.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/35351829811.png" group-title="Pakistan News",PAK: NEWS ONE HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179040.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/16014643231.png" group-title="Pakistan News",PAK: Public NEWS HD TV
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179022.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/74820870381.png" group-title="Pakistan News",PAK: ROZE NEWS TV HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179065.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/cca6588ce8ba65b3e07626d0d07c4c7f.png" group-title="Pakistan News",PAK: SUNO TV HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/689908.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/79036086571.png" group-title="Pakistan News",PAK: ROHI TV HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179067.ts
+#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/R.8cfb65d47af8ca6b5ecda0ad57532804?rik=PIK%2btWmYp4AJLA&pid=ImgRaw&r=0" group-title="Pakistan News",PAK: Vsh news
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/581906.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/chimg/city42.jpg" group-title="Pakistan News",PAK: CITY 42 NEWS HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179043.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/77879330041.png" group-title="DOCUMENTARY",ANIMAL PLANET ENG HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/586730.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/chimg/3174409551.jpg" group-title="DOCUMENTARY",ANIMAL PLANET HINDH HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/466050.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/chimg/8129620278.png" group-title="DOCUMENTARY",IN SONY BBC ENG HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/60152.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/chimg/b53118cfb940d29ae313b3ff2a97973f.jpg" group-title="DOCUMENTARY",BBC Earth Hindi HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/179127.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/26991132821.png" group-title="DOCUMENTARY",National Geographic ENG HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/60146.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/50353419321.png" group-title="DOCUMENTARY",National GEO HINDI HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/586733.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/71d2c00e3e765aa4ce7efa370ab183f9.png" group-title="DOCUMENTARY",NAT GEOENG HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/465835.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/14464391491.png" group-title="DOCUMENTARY",NAT GEO WILD HD HINDI
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/547645.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/16399646921.png" group-title="DOCUMENTARY",DISCOVERY HD ENG
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325213.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/67105710731.png" group-title="DOCUMENTARY",DISCOVERY HINDH HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325394.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/10271136661.png" group-title="DOCUMENTARY",DISCOVERY SCIENCE ENG SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325230.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/10271136661.png" group-title="DOCUMENTARY",Discovery Science Hindi HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325251.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/25853500771.png" group-title="DOCUMENTARY",INVST  DISCOVERY HINDH SD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325393.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/jio_icon/65200175131.png" group-title="DOCUMENTARY",HISTORY TV ENG HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/586731.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/41937615481.png" group-title="DOCUMENTARY",HISTORY TV HINDH HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/325187.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/78232829731.png" group-title="DOCUMENTARY",TRAVEL XP HINDI HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/111939.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/72801574231.png" group-title="DOCUMENTARY",TLC HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/586734.ts
+#EXTINF:-1 tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/69467233771.png" group-title="DOCUMENTARY",Love Nature HD
+http://geoiptv.me:8880/live/1be66dc8/2cb48de8/466054.ts
